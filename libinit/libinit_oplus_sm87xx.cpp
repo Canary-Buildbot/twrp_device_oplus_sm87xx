@@ -116,6 +116,9 @@ void vendor_load_properties() {
     if (prjname == 24926) {
         OverrideProperty("persist.twrp.rotation", "270");
     }
+    if (prjname == 24924) {
+        OverrideProperty("ro.twrp.touch.rotation", "270");
+    }
     // Set a prop to handle strongbox
     switch (prjname) {
         case 24816:
